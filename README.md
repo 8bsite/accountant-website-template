@@ -1,6 +1,6 @@
 # Free HTML accountant website template with scroll animations and no libraries
 
-Accountant website template: a one-page site for a practice that does bookkeeping, tax returns and payroll for small businesses, built from flat blocks of orange, lavender, sage and black with giant tight type. It has a sample monthly report, a twelve-month tax calendar, three fixed monthly plans and a booking form. Its scroll motion runs on CSS with no JavaScript libraries, in one file with an AGENTS.md for your AI agent.
+Accountant website template: a one-page site for a practice that does bookkeeping, tax returns and payroll for small businesses, in flat blocks of orange, lavender, sage and black. Of our free templates for accountancy practices, it suits practices that sell fixed monthly fees, with a sample report, a tax calendar and a booking form. Scroll motion is CSS only, in one file with an AGENTS.md.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) ![one HTML file: no build](https://img.shields.io/badge/one%20HTML%20file-no%20build-orange) ![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
 
@@ -80,7 +80,7 @@ Among website templates for accountants, pick this one when your accountant webs
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 122 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 113+ (it uses color-mix(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout, while any load-in or looping animation still plays; with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 129 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
 A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.27 from jsDelivr, 113 KB; its scroll motion also plays in Firefox. Use one of the two files.
 

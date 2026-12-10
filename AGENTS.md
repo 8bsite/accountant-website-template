@@ -14,19 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:nav`: `.nav__menu` `.menu` `.menu__close`
-  - `section-script:opening`: `.op-stage`
-  - `section-script:month`: `.mo-bar`
-  - `section-script:fees`: `.fe-plan` `.fe-price`
-  - `section-script:contact`: `.ct-form` `.ct-status`
-  - `scene-script:opening-cover`: `.op-stage` `.op-cover` `.op-year` `.op-tile`
-  - `scene-script:month-walk`: `.mo-sheet` `.mo-part` `.mo-note` `.mo-key` `.mo-bar__fill`
-  - `scene-script:services-clarity`: `.sv-slabs` `.sv-slab`
-  - `scene-script:year-filed`: `.yr-view` `.yr-track` `.yr-chip` `.yr-chip__fill`
-  - `scene-script:fees-rise`: `.fe-plan` `.fe-fill`
-  - `scene-script:footer-close`: `.ft-year`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Tallyhouse` is 10.
 - The bar chart in the sample report and the fee blocks read their numbers from <data value="…"> elements: when you change a figure, change the value too and the heights follow.
 - The colour tint and the dot screen on the photos are CSS over ordinary photos, so a new photo takes the slab colours on its own; the three slab colours are --color-3, --color-4 and --color-5 in :root.
@@ -39,7 +27,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - Book a free call buttons in the nav, the phone menu and the first screen: now #contact; owner's target: your booking page (Calendly, Cal.com) or keep them on the contact form.
 - Start as a sole trader / Start as a company / Start with your team in fees: now #contact; owner's target: your sign-up or onboarding URL for each plan.
 - Start the switch in switching: now #contact; owner's target: your onboarding form or booking page.
-- The form in `#contact` (fields `name`, `email`, `phone`, `need`, `message`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `email`, `phone`, `need`, `message`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Tallyhouse (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (19, Unsplash: opening 8, services 3, switching 1, client-stories 3, accountants 4): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
