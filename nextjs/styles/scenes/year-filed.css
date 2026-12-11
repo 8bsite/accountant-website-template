@@ -1,0 +1,11 @@
+/* scene:year-filed: from the HTML version's <style data-8b-part="scene:year-filed"> block */
+@layer template.scenes {
+[data-8b-live] #year { view-timeline: --year-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #year::after { content: ""; display: block; height: var(--year-run, 0px); }
+[data-8b-live] #year .yr-pin { position: sticky; top: 0; }
+[data-8b-live] #year .yr-view { overflow: clip; min-width: 0; }
+[data-8b-live] #year .yr-track { animation: year-track linear both; animation-timeline: --year-t1; animation-range: cover 100vh cover calc(100vh + max(var(--year-run, 0px), 1px)); }
+[data-8b-live] #year .yr-chip__fill { animation: year-fill linear both; animation-timeline: --year-t1; animation-range: cover calc(100vh + var(--year-a, 0px)) cover calc(100vh + var(--year-b, 1px)); }
+@keyframes year-track { 0% { translate: 0px 0px; } 100% { translate: calc(-1 * var(--year-run, 0px)) 0px; } }
+@keyframes year-fill { 0% { scale: var(--year-from, 1) 1; } 100% { scale: 1 1; } }
+}

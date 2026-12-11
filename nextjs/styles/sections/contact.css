@@ -1,0 +1,32 @@
+/* section:contact: from the HTML version's <style data-8b-part="section:contact"> block */
+@layer template.sections {
+#contact { padding: 128px 0; }
+#contact .ct { row-gap: 48px; align-items: start; }
+#contact .ct-copy { grid-column: 1 / span 5; display: grid; gap: 26px; }
+#contact .ct-title { font-size: clamp(46px, 5.8vw, 86px); }
+#contact .ct-details { display: grid; border-top: 1px solid var(--color-2); }
+#contact .ct-details div { display: grid; grid-template-columns: 7em 1fr; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--color-2); }
+#contact .ct-details dt { padding-top: 3px; }
+#contact .ct-form { grid-column: 7 / span 6; display: grid; gap: 18px; padding: 28px; background: var(--color-2); color: var(--color-1); }
+#contact .ct-form :focus-visible { outline-color: var(--color-3); }
+#contact .ct-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+#contact .ct-choices { display: grid; gap: 8px; margin: 0; padding: 0; border: 0; }
+#contact .ct-choices legend { margin-bottom: 8px; padding: 0; }
+#contact .ct-choice { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 16px; background: var(--choice-color, var(--color-5)); color: var(--color-2); cursor: pointer; font-weight: 500; }
+#contact .ct-choice input { width: 20px; height: 20px; margin: 0; accent-color: var(--color-2); }
+#contact .ct-choice input:focus-visible { outline: 2px solid var(--color-2); outline-offset: 2px; }
+#contact textarea.m-field__input { min-height: 120px; resize: vertical; }
+#contact .ct-form .m-btn-2 { min-height: 60px; }
+#contact .ct-note { color: var(--color-7); }
+#contact .ct-status { padding: 14px 16px; background: var(--color-4); color: var(--color-2); font-weight: 500; }
+@media (max-width: 899px) {
+  #contact { padding: 96px 0; }
+  #contact .ct-copy, #contact .ct-form { grid-column: 1 / -1; }
+  #contact .ct-form { padding: 20px 16px; margin-inline: calc(-1 * var(--space-1)); }
+  #contact .ct-pair { grid-template-columns: 1fr; }
+}
+@media (max-width: 389px) {
+  #contact .ct-details div { grid-template-columns: 5em minmax(0, 1fr); gap: 12px; }
+  #contact .ct-details dd { overflow-wrap: anywhere; }
+}
+}

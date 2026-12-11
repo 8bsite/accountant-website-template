@@ -1,0 +1,27 @@
+/* section:cases: from the HTML version's <style data-8b-part="section:cases"> block */
+@layer template.sections {
+#cases { padding: 128px 0 0; }
+#cases .cs-head { display: grid; gap: 22px; padding-bottom: 56px; }
+#cases .cs-case { display: grid; grid-template-columns: 5fr 7fr; min-height: min(78svh, 620px); }
+#cases .cs-case:nth-child(even) { grid-template-columns: 7fr 5fr; }
+#cases .cs-case:nth-child(even) .cs-portrait { order: 2; }
+#cases .cs-portrait { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto 1fr auto; gap: 20px; padding: 20px; background: var(--color-2); color: var(--color-1); }
+#cases .cs-glyph { font-size: 96px; font-weight: 700; line-height: .7; letter-spacing: -0.08em; }
+#cases .cs-photo { grid-column: 2; grid-row: 1 / span 2; width: clamp(150px, 17vw, 240px); aspect-ratio: 4 / 5; }
+#cases .cs-who { grid-column: 1 / -1; grid-row: 3; display: grid; gap: 4px; }
+#cases .cs-who strong { font-size: 22px; font-weight: 500; letter-spacing: -0.03em; }
+#cases .cs-who span { color: var(--color-7); }
+#cases .cs-quote { display: grid; align-content: space-between; gap: 40px; padding: 20px 24px 24px; background: var(--case-color, var(--color-5)); }
+#cases .cs-text { max-width: 17em; font-size: clamp(26px, 3.1vw, 44px); line-height: 1.06; letter-spacing: -0.045em; }
+#cases .cs-fact { display: grid; gap: 6px; max-width: 28em; }
+#cases .cs-fact .m-rule { margin-bottom: 8px; }
+@media (max-width: 899px) {
+  #cases { padding-top: 96px; }
+  #cases .cs-case, #cases .cs-case:nth-child(even) { grid-template-columns: 1fr; min-height: 0; }
+  #cases .cs-case:nth-child(even) .cs-portrait { order: 0; }
+  #cases .cs-portrait { min-height: 300px; }
+  #cases .cs-glyph { font-size: 72px; }
+  #cases .cs-photo { width: 150px; }
+  #cases .cs-quote { padding: 18px 16px 22px; }
+}
+}

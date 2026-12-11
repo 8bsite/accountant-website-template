@@ -1,0 +1,15 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power3-inout: linear(0, 0, 0.0001, 0.0003, 0.0008, 0.0019, 0.004, 0.0075, 0.0128, 0.0205, 0.0313, 0.0457, 0.0648, 0.0892, 0.1201, 0.1582, 0.2048, 0.261, 0.3281, 0.4073, 0.5, 0.5927, 0.672, 0.739, 0.7952, 0.8418, 0.88, 0.9107, 0.9352, 0.9543, 0.9688, 0.9795, 0.9872, 0.9925, 0.996, 0.998, 0.9992, 0.9998, 1, 1, 1); }
+[data-8b-live] [data-8b-motion~="rule"] { animation-name: motion-rule-scale; animation-duration: 1.1s; animation-delay: calc(0s + var(--rule-delay, 0s)); animation-timing-function: var(--ease-power3-inout); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="rule"].is-in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="tint"] .m-photo__img { animation-name: motion-tint-m-photo-img-clippath, motion-tint-m-photo-img-scale; animation-duration: 1.1s, 1.4s; animation-delay: calc(0s + var(--tint-delay, 0s)); animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1), cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="tint"].is-in .m-photo__img { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="mark"] { animation-name: motion-mark-backgroundsize, motion-mark-color; animation-duration: 0.9s; animation-delay: calc(0s + var(--mark-delay, 0s)); animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1), linear; animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="mark"].is-in { animation-play-state: running; }
+@keyframes motion-rule-scale { 0% { scale: 0 1; } 100% { scale: 1; } }
+@keyframes motion-tint-m-photo-img-clippath { 0% { clip-path: inset(100% 0% 0%); } 100% { clip-path: inset(0%); } }
+@keyframes motion-tint-m-photo-img-scale { 0% { scale: 1.12; } 100% { scale: 1; } }
+@keyframes motion-mark-backgroundsize { 0% { background-size: 0% 100%; } 100% { background-size: 100% 100%; } }
+@keyframes motion-mark-color { 0% { color: var(--color-2); animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1); } 100% { color: var(--color-2); } }
+}

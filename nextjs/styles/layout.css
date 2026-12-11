@@ -1,0 +1,6 @@
+/* layout: from the HTML version's <style data-8b-part="layout"> block */
+@layer template.layout {
+.wrap { padding-inline: var(--space-1); }
+.grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; }
+@media (max-width: 767px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 12px; } }
+}

@@ -1,0 +1,7 @@
+/* scene:month-walk: from the HTML version's <style data-8b-part="scene:month-walk"> block */
+@layer template.scenes {
+[data-8b-live] #month .mo-band { opacity: 0; visibility: hidden; translate: 0px var(--month-band-y, 0px); scale: 1 var(--month-band-s, 1); transition: opacity .3s cubic-bezier(0.3333, 0.6667, 0.6667, 1), visibility .3s, translate .6s cubic-bezier(0.76, 0, 0.24, 1), scale .6s cubic-bezier(0.76, 0, 0.24, 1); }
+[data-8b-live] #month .mo-sheet[data-lit] .mo-band { opacity: 1; visibility: visible; transition: opacity .6s cubic-bezier(0.76, 0, 0.24, 1), visibility .6s, translate .6s cubic-bezier(0.76, 0, 0.24, 1), scale .6s cubic-bezier(0.76, 0, 0.24, 1); }
+[data-8b-live] #month .mo-bar__fill { scale: 1 0.06; transition: scale .8s cubic-bezier(0.25, 1, 0.5, 1) calc(var(--i, 0) * 35ms); }
+[data-8b-live] #month .mo-sheet[data-cash] .mo-bar__fill { scale: 1 1; }
+}

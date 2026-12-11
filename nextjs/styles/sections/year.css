@@ -1,0 +1,33 @@
+/* section:year: from the HTML version's <style data-8b-part="section:year"> block */
+@layer template.sections {
+#year { background: var(--color-2); color: var(--color-1); }
+#year :focus-visible { outline-color: var(--color-3); }
+#year .yr-pin { display: grid; align-content: center; row-gap: 40px; min-height: 100svh; padding: 88px 0 56px; }
+#year .yr-head { row-gap: 18px; }
+#year .yr-head .m-rule { grid-column: 1 / -1; }
+#year .yr-head h2 { grid-column: 1 / span 6; }
+#year .yr-intro { grid-column: 8 / span 5; color: var(--color-7); max-width: 30em; }
+#year .yr-key { grid-column: 8 / span 5; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14px; }
+#year .yr-key li { display: flex; align-items: center; gap: 8px; }
+#year .yr-swatch { width: 14px; height: 14px; background: var(--chip); }
+#year .yr-view { position: relative; overflow-x: auto; overflow-y: hidden; }
+#year .yr-track { display: flex; width: max-content; padding: 0 52vw 6px var(--space-1); }
+#year .yr-month { display: grid; align-content: start; gap: 12px; width: 268px; margin-right: 16px; padding-top: 14px; border-top: 1px solid var(--color-7); }
+#year .yr-name { font-size: 44px; font-weight: 500; letter-spacing: -0.05em; line-height: 1; }
+#year .yr-name span { margin-left: 8px; font-size: 14px; letter-spacing: 0; color: var(--color-7); font-weight: 500; }
+#year .yr-chips { display: grid; gap: 8px; }
+#year .yr-chip { position: relative; display: grid; gap: 3px; padding: 10px 12px 11px; background: var(--color-1); color: var(--color-2); }
+#year .yr-chip__fill { position: absolute; inset: 0; background: var(--chip); transform-origin: 0 50%; }
+#year .yr-date, #year .yr-what { position: relative; }
+#year .yr-date { font-size: 13px; font-weight: 700; letter-spacing: 0.02em; }
+#year .yr-what { font-size: 15px; line-height: 1.25; }
+#year .yr-line { position: absolute; z-index: 2; top: 0; bottom: 0; left: 50%; width: 2px; margin-left: -1px; background: var(--color-3); pointer-events: none; }
+@media (max-width: 899px) {
+  #year .yr-pin { row-gap: 28px; padding: 72px 0 40px; }
+  #year .yr-head h2, #year .yr-intro, #year .yr-key { grid-column: 1 / -1; }
+  #year .yr-head h2 { font-size: clamp(30px, 8.6vw, 40px); }
+  #year .yr-intro { font-size: 15px; }
+  #year .yr-month { width: 76vw; }
+  #year .yr-name { font-size: 36px; }
+}
+}

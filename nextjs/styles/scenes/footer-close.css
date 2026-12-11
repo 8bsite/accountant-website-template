@@ -1,0 +1,10 @@
+/* scene:footer-close: from the HTML version's <style data-8b-part="scene:footer-close"> block */
+@layer template.scenes {
+[data-8b-live] #footer { view-timeline: --footer-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #footer .ft-mark, [data-8b-live] #footer .ft-year { animation-timeline: --footer-t1; animation-range: cover 0% cover calc(100% - 100vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+[data-8b-live] #footer .ft-mark { animation-name: footer-mark-translate, footer-mark-scale; transform-origin: 0% 100%; }
+[data-8b-live] #footer .ft-year { animation-name: footer-year; }
+@keyframes footer-mark-translate { 0% { translate: 0px 35%; } 100% { translate: 0px 0px; } }
+@keyframes footer-mark-scale { 0% { scale: 1.08; } 100% { scale: 1; } }
+@keyframes footer-year { 0% { translate: var(--footer-year-x, 0px) 0px; } 100% { translate: 0px 0px; } }
+}

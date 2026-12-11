@@ -1,0 +1,9 @@
+/* scene:fees-rise: from the HTML version's <style data-8b-part="scene:fees-rise"> block */
+@layer template.scenes {
+[data-8b-live] #fees .fe-plans { view-timeline: --fees-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #fees .fe-plans > .fe-plan > .fe-stage > .fe-fill, [data-8b-live] #fees .fe-plans > .fe-plan > .fe-stage > .fe-top { animation-timeline: --fees-t1; animation-range: cover calc(12vh + 10.875vh * var(--i)) cover calc(48.25vh + 10.875vh * var(--i)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; }
+[data-8b-live] #fees .fe-plans > .fe-plan > .fe-stage > .fe-fill { animation-name: fees-fill; }
+[data-8b-live] #fees .fe-plans > .fe-plan > .fe-stage > .fe-top { animation-name: fees-top; transform: none; }
+@keyframes fees-fill { 0% { clip-path: inset(100% 0% 0%); } 100% { clip-path: inset(0%); } }
+@keyframes fees-top { 0% { translate: 0px var(--fees-rise, 0px); } 100% { translate: 0px 0px; } }
+}

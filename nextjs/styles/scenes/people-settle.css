@@ -1,0 +1,16 @@
+/* scene:people-settle: from the HTML version's <style data-8b-part="scene:people-settle"> block */
+@layer template.scenes {
+[data-8b-live] #people .pp-grid { view-timeline: --people-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #people .pp-grid > .pp-person { animation-timeline: --people-t1; animation-range: cover calc(5vh + 4.0645vh * var(--i)) cover calc(55.8065vh + 4.0645vh * var(--i)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
+@keyframes people-li-pp-person-translate-d { 0% { translate: var(--people-li-pp-person-translate-from, 22.959vw) calc(var(--people-li-pp-person-translate-from-2, 12%) + 80px); } 100% { translate: 0px 0px; } }
+@keyframes people-li-pp-person-translate-m { 0% { translate: 33.248% calc(12% + 80px); } 100% { translate: 0px 0px; } }
+@keyframes people-li-pp-person-rotate { 0% { rotate: var(--people-li-pp-person-rotate-from, -7deg); } 100% { rotate: 0deg; } }
+@keyframes people-li-pp-person-translate-2 { 0% { translate: -33.248% calc(-12% + 80px); } 100% { translate: 0px 0px; } }
+@media (min-width: 900px) {
+  [data-8b-live] #people .pp-grid > .pp-person { animation-name: people-li-pp-person-translate-d, people-li-pp-person-rotate; }
+}
+@media (max-width: 899px) {
+  [data-8b-live] #people .pp-grid > li:nth-of-type(2n+1) { animation-name: people-li-pp-person-translate-m, people-li-pp-person-rotate; }
+  [data-8b-live] #people .pp-grid > li:nth-of-type(2n+2) { animation-name: people-li-pp-person-translate-2, people-li-pp-person-rotate; }
+}
+}

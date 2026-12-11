@@ -1,0 +1,25 @@
+/* section:faq: from the HTML version's <style data-8b-part="section:faq"> block */
+@layer template.sections {
+#faq { padding: 120px 0; background: var(--color-5); }
+#faq .fq { row-gap: 40px; align-items: start; }
+#faq .fq-head { grid-column: 1 / span 5; display: grid; gap: 22px; }
+#faq .fq-head p { max-width: 26em; color: var(--color-6); }
+#faq .fq-list { grid-column: 7 / span 6; border-top: 1px solid var(--color-2); }
+#faq .fq-item { border-bottom: 1px solid var(--color-2); }
+#faq .fq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 16px 0; cursor: pointer; list-style: none; }
+#faq .fq-item summary::-webkit-details-marker { display: none; }
+#faq .fq-item summary:focus-visible { outline-offset: 4px; }
+#faq .fq-icon { flex: none; min-width: 44px; min-height: 44px; padding: 0; font-size: 24px; font-weight: 400; }
+#faq .fq-icon span { display: block; transition: transform .35s cubic-bezier(.7, 0, .2, 1); }
+#faq .fq-item[open] .fq-icon span { transform: rotate(45deg); }
+@media (hover: hover) {
+  #faq .fq-item summary:hover .fq-icon { color: var(--color-2); }
+  #faq .fq-item summary:hover .fq-icon::before { clip-path: inset(0 0 0 0); }
+}
+#faq .fq-a { max-width: 34em; padding: 0 64px 24px 0; }
+@media (max-width: 899px) {
+  #faq { padding: 96px 0; }
+  #faq .fq-head, #faq .fq-list { grid-column: 1 / -1; }
+  #faq .fq-a { padding-right: 0; }
+}
+}

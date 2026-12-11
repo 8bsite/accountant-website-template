@@ -1,0 +1,80 @@
+/* section:opening: from the HTML version's <style data-8b-part="section:opening"> block */
+@layer template.sections {
+#opening { position: relative; background: var(--color-1); }
+#opening .op-cover :focus-visible, #opening .op-second :focus-visible { outline-color: var(--color-3); }
+#opening .op-stage { --cw: min(52vw, 680px); --ch: min(calc(100svh - 150px), 640px); --cy: calc(48px + (100svh - 48px - var(--ch)) / 2); position: sticky; top: 0; height: 100svh; overflow: hidden; }
+#opening .op-tiles { position: absolute; inset: 0; z-index: 0; }
+#opening .op-tile { position: absolute; left: var(--tx); top: var(--ty); width: var(--tw); height: var(--th); }
+#opening .op-tile__frame { position: absolute; inset: 0; }
+#opening .op-tile__frame .m-photo__img { position: absolute; inset: -14% 0 auto; height: 128%; }
+#opening .op-tile .m-badge { position: absolute; z-index: 1; }
+#opening .op-tile:nth-child(1) { --tx: -2%; --ty: 9%; --tw: 25%; --th: 36%; --photo-tint: var(--color-4); }
+#opening .op-tile:nth-child(1) .m-badge { right: 0; bottom: 0; }
+#opening .op-tile:nth-child(2) { --tx: 4%; --ty: 58%; --tw: 17%; --th: 27%; --photo-tint: var(--color-5); }
+#opening .op-tile:nth-child(2) .m-badge { left: 0; bottom: 0; }
+#opening .op-tile:nth-child(3) { --tx: 15%; --ty: 76%; --tw: 15%; --th: 30%; --photo-tint: var(--color-3); }
+#opening .op-tile:nth-child(3) .m-badge { left: 0; top: 0; }
+#opening .op-tile:nth-child(4) { --tx: 59%; --ty: 7%; --tw: 21%; --th: 26%; --photo-tint: var(--color-3); }
+#opening .op-tile:nth-child(4) .m-badge { right: 0; top: 0; }
+#opening .op-tile:nth-child(5) { --tx: 80%; --ty: 14%; --tw: 14%; --th: 21%; --photo-tint: var(--color-4); }
+#opening .op-tile:nth-child(5) .m-badge { right: 0; bottom: 0; }
+#opening .op-tile:nth-child(6) { --tx: 86%; --ty: 40%; --tw: 18%; --th: 30%; --photo-tint: var(--color-5); }
+#opening .op-tile:nth-child(6) .m-badge { left: 0; bottom: 0; }
+#opening .op-tile:nth-child(7) { --tx: 70%; --ty: 62%; --tw: 17%; --th: 32%; --photo-tint: var(--color-4); }
+#opening .op-tile:nth-child(7) .m-badge { right: 0; top: 0; }
+#opening .op-tile:nth-child(8) { --tx: 45%; --ty: 94%; --tw: 15%; --th: 22%; --photo-tint: var(--color-3); }
+#opening .op-tile:nth-child(8) .m-badge { right: 0; bottom: auto; top: 0; }
+#opening .op-ground { --spread: 0; position: absolute; inset: 0; background: var(--color-2); clip-path: inset(calc(var(--cy) * (1 - var(--spread))) calc((100% - var(--cw)) / 2 * (1 - var(--spread))) calc((100% - var(--cy) - var(--ch)) * (1 - var(--spread))) calc((100% - var(--cw)) / 2 * (1 - var(--spread)))); }
+#opening .op-cover { position: absolute; top: var(--cy); left: calc((100% - var(--cw)) / 2); width: var(--cw); height: var(--ch); display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto 1fr auto; padding: 22px 22px 18px; background: var(--color-2); color: var(--color-1); }
+#opening .op-head { grid-column: 1 / -1; }
+#opening .op-title { font-size: clamp(46px, 8.4vw, 118px); max-width: 9ch; }
+#opening .op-lead { max-width: 25em; margin-top: 22px; font-size: clamp(17px, 1.55vw, 21px); line-height: 1.22; font-weight: 400; letter-spacing: -0.02em; }
+#opening .op-actions { grid-row: 3; align-self: end; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
+#opening .op-year { grid-row: 3; grid-column: 2; align-self: end; font-size: clamp(44px, 6vw, 88px); font-weight: 700; line-height: .8; letter-spacing: -0.06em; }
+#opening .op-second { position: relative; z-index: 2; min-height: 100svh; background: var(--color-2); color: var(--color-1); padding: 120px var(--space-1) 64px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 16px; align-content: space-between; row-gap: 64px; }
+#opening .op-statement { grid-column: 1 / span 10; font-size: clamp(36px, 4.9vw, 70px); line-height: 1.02; letter-spacing: -0.05em; }
+#opening .op-statement .m-mark { padding: 0 .06em; }
+#opening .op-ledger { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 16px; }
+#opening .op-ledger li { display: grid; gap: 14px; align-content: start; }
+#opening .op-ledger .m-rule { color: var(--color-7); opacity: 1; }
+#opening .op-ledger p { max-width: 24em; color: var(--color-7); }
+#opening .op-ledger .m-text-5 { color: var(--color-1); }
+#opening .op-more { grid-column: 1 / -1; justify-self: start; }
+@media (prefers-reduced-motion: no-preference) {
+  #opening .op-tile__frame { animation: op-open .7s cubic-bezier(.2, .7, .1, 1) backwards; animation-delay: calc(var(--i, 0) * 60ms); }
+  #opening .op-tile:nth-child(2) .op-tile__frame { --i: 2; } #opening .op-tile:nth-child(3) .op-tile__frame { --i: 4; }
+  #opening .op-tile:nth-child(4) .op-tile__frame { --i: 1; } #opening .op-tile:nth-child(5) .op-tile__frame { --i: 3; }
+  #opening .op-tile:nth-child(6) .op-tile__frame { --i: 5; } #opening .op-tile:nth-child(7) .op-tile__frame { --i: 6; }
+  #opening .op-tile:nth-child(8) .op-tile__frame { --i: 7; }
+  #opening .op-tile__frame .m-photo__img { animation: op-pan 5.2s ease-in-out infinite alternate; }
+  #opening .op-tile:nth-child(even) .op-tile__frame .m-photo__img { animation-duration: 4.4s; animation-direction: alternate-reverse; }
+  #opening .op-stage.is-idle .m-photo__img { animation-play-state: paused; }
+  #opening .op-head, #opening .op-actions { animation: op-rise .8s cubic-bezier(.2, .7, .1, 1) backwards; }
+  #opening .op-actions { animation-delay: .12s; }
+}
+@keyframes op-open { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes op-pan { from { transform: translate3d(0, -9%, 0); } to { transform: translate3d(0, 9%, 0); } }
+@keyframes op-rise { from { transform: translate3d(0, 28px, 0); } to { transform: none; } }
+@media (max-width: 767px) {
+  #opening .op-stage { --cw: calc(100% - 2 * var(--space-1)); --ch: 64svh; --cy: 30svh; }
+  #opening .op-cover { padding: 16px 16px 14px; }
+  #opening .op-title { font-size: clamp(44px, 13.4vw, 60px); }
+  #opening .op-lead { margin-top: 14px; font-size: 16px; }
+  #opening .op-actions { grid-column: 1 / -1; }
+  #opening .op-year { grid-row: 2; align-self: end; justify-self: end; font-size: 44px; margin-bottom: 14px; }
+  #opening .op-tile:nth-child(1) { --tx: -6%; --ty: 7.5%; --tw: 42%; --th: 19%; }
+  #opening .op-tile:nth-child(2) { --tx: 38%; --ty: 6.5%; --tw: 26%; --th: 13%; }
+  #opening .op-tile:nth-child(2) .m-badge { left: 0; bottom: 0; top: auto; }
+  #opening .op-tile:nth-child(3) { --tx: 66%; --ty: 9%; --tw: 40%; --th: 18%; }
+  #opening .op-tile:nth-child(4) { --tx: 34%; --ty: 19.5%; --tw: 30%; --th: 12%; }
+  #opening .op-tile:nth-child(5) { --tx: 6%; --ty: 95.5%; --tw: 34%; --th: 12%; }
+  #opening .op-tile:nth-child(5) .m-badge { left: 0; top: 0; right: auto; bottom: auto; }
+  #opening .op-tile:nth-child(6) { --tx: 56%; --ty: 94.5%; --tw: 38%; --th: 12%; }
+  #opening .op-tile:nth-child(6) .m-badge { right: 0; top: 0; left: auto; bottom: auto; }
+  #opening .op-tile:nth-child(7), #opening .op-tile:nth-child(8) { display: none; }
+  #opening .op-second { padding-top: 96px; grid-template-columns: 1fr; row-gap: 40px; }
+  #opening .op-statement { grid-column: 1; font-size: clamp(32px, 9vw, 40px); }
+  #opening .op-ledger { grid-template-columns: 1fr; row-gap: 24px; }
+  #opening .op-more { grid-column: 1; }
+}
+}

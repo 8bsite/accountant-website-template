@@ -1,0 +1,28 @@
+/* section:services: from the HTML version's <style data-8b-part="section:services"> block */
+@layer template.sections {
+#services { background: var(--color-1); padding-top: 112px; }
+#services .sv-head { row-gap: 22px; padding-bottom: 56px; }
+#services .sv-head .m-rule { grid-column: 1 / -1; }
+#services .sv-head h2 { grid-column: 1 / span 7; }
+#services .sv-head p { grid-column: 9 / span 4; align-self: end; }
+#services .sv-slab { background: var(--slab-color, var(--color-3)); color: var(--color-2); }
+#services .sv-slab__in { min-height: 100svh; padding-top: 16px; padding-bottom: 28px; row-gap: 28px; align-content: start; }
+#services .sv-slab .m-rule { grid-column: 1 / -1; }
+#services .sv-name { grid-column: 1 / span 6; font-size: clamp(54px, 8.4vw, 124px); }
+#services .sv-copy { grid-column: 7 / span 5; display: grid; gap: 16px; align-content: start; padding-top: 6px; }
+#services .sv-copy .m-text { max-width: 30em; }
+#services .sv-photo { grid-column: 1 / span 5; align-self: end; aspect-ratio: 4 / 3; }
+#services .sv-dots { --dot-cell: 6px; --dot-r: 1.2px; position: absolute; inset: 0; z-index: 1; background-image: radial-gradient(circle at 50% 50%, var(--slab-color, var(--color-3)) var(--dot-r), transparent calc(var(--dot-r) + .7px)); background-size: var(--dot-cell) var(--dot-cell); background-position: 50% 50%; pointer-events: none; }
+#services .sv-list { grid-column: 7 / span 6; align-self: end; display: grid; gap: 12px; }
+#services .sv-list ul { border-top: 1px solid var(--color-2); }
+#services .sv-list li { padding: 10px 0; border-bottom: 1px solid var(--color-2); }
+#services .sv-list .m-btn { margin-top: 8px; }
+@media (min-width: 900px) and (min-height: 680px) { #services .sv-slab { position: sticky; top: 0; } }
+@media (max-width: 899px) {
+  #services { padding-top: 88px; }
+  #services .sv-head h2, #services .sv-head p { grid-column: 1 / -1; }
+  #services .sv-slab__in { min-height: 0; padding-bottom: 40px; row-gap: 22px; }
+  #services .sv-name, #services .sv-copy, #services .sv-photo, #services .sv-list { grid-column: 1 / -1; }
+  #services .sv-name { font-size: clamp(46px, 14vw, 72px); }
+}
+}

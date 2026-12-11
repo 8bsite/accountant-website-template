@@ -1,0 +1,24 @@
+/* section:nav: from the HTML version's <style data-8b-part="section:nav"> block */
+@layer template.sections {
+#nav { position: fixed; inset: 0 0 auto 0; z-index: 50; display: flex; align-items: stretch; height: 48px; background: var(--color-1); border-bottom: 1px solid var(--color-2); transition: transform .45s cubic-bezier(.7, 0, .2, 1); }
+#nav.is-hidden { transform: translateY(-100%); }
+#nav .nav__logo { display: flex; align-items: center; gap: 8px; padding: 0 16px; background: var(--color-2); color: var(--color-1); text-decoration: none; font-size: 22px; font-weight: 700; letter-spacing: -0.05em; line-height: 1; }
+#nav .nav__logo small { font-size: 12px; font-weight: 600; letter-spacing: 0; padding-top: 2px; }
+#nav .nav__cta { min-width: 260px; min-height: 0; }
+#nav .nav__links { display: flex; margin-left: auto; }
+#nav .nav__link { display: flex; align-items: center; padding: 0 22px; border-left: 1px solid var(--color-2); font-size: 15px; font-weight: 500; letter-spacing: -0.02em; text-decoration: none; background: linear-gradient(var(--color-4), var(--color-4)) no-repeat 0 100% / 100% 0%; transition: background-size .4s cubic-bezier(.7, 0, .2, 1); }
+@media (hover: hover) { #nav .nav__link:hover { background-size: 100% 100%; } }
+#nav .nav__menu { display: none; margin-left: auto; border-width: 0 0 0 1px; min-height: 0; }
+#nav .menu { position: fixed; inset: 0; z-index: 60; display: grid; grid-template-rows: auto 1fr auto; background: var(--color-2); color: var(--color-1); padding: 0 0 24px; overflow-y: auto; }
+#nav .menu[hidden] { display: none; }
+#nav .menu :focus-visible { outline-color: var(--color-3); }
+#nav .menu__top { display: flex; justify-content: space-between; height: 48px; border-bottom: 1px solid var(--color-7); }
+#nav .menu__close { border-width: 0 0 0 1px; min-height: 0; color: var(--color-1); }
+#nav .menu__links { display: grid; align-content: start; padding: 24px var(--space-1); }
+#nav .menu__links a { display: block; padding: 10px 0; border-bottom: 1px solid var(--color-7); color: var(--color-1); text-decoration: none; font-size: 40px; font-weight: 500; letter-spacing: -0.045em; line-height: 1.05; }
+#nav .menu__cta { margin: 0 var(--space-1); }
+@media (max-width: 899px) {
+  #nav .nav__links, #nav .nav__cta { display: none; }
+  #nav .nav__menu { display: inline-grid; }
+}
+}

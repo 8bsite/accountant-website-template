@@ -1,0 +1,18 @@
+/* section:switch: from the HTML version's <style data-8b-part="section:switch"> block */
+@layer template.sections {
+#switch { padding: 128px 0; }
+#switch .sw { row-gap: 40px; align-items: center; }
+#switch .sw-photo { --photo-tint: var(--color-3); grid-column: 1 / span 6; margin-left: calc(-1 * var(--space-1)); aspect-ratio: 1 / 1; }
+#switch .sw-copy { grid-column: 8 / span 5; display: grid; gap: 24px; }
+#switch .sw-steps { display: grid; }
+#switch .sw-steps li { display: grid; grid-template-columns: 52px 1fr; column-gap: 16px; row-gap: 8px; padding-bottom: 20px; }
+#switch .sw-steps .m-rule { grid-column: 1 / -1; margin-bottom: 14px; }
+#switch .sw-num { font-size: 34px; font-weight: 500; letter-spacing: -0.05em; line-height: .9; }
+#switch .sw-steps h3 { margin-bottom: 6px; }
+#switch .sw-copy > .m-link { justify-self: start; }
+@media (max-width: 899px) {
+  #switch { padding: 96px 0; }
+  #switch .sw-photo { grid-column: 1 / -1; margin-right: calc(-1 * var(--space-1)); aspect-ratio: 4 / 3; }
+  #switch .sw-copy { grid-column: 1 / -1; }
+}
+}

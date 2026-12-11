@@ -1,0 +1,24 @@
+/* scene:opening-cover: from the HTML version's <style data-8b-part="scene:opening-cover"> block */
+@property --opening-spread { syntax: '<number>'; inherits: true; initial-value: 1; }
+@layer template.scenes {
+[data-8b-live] #opening { view-timeline: --opening-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #opening .op-tiles > .op-tile, [data-8b-live] #opening .op-ground, [data-8b-live] #opening .op-year, [data-8b-live] #opening .op-statement > .m-mark { animation-timeline: --opening-t1; animation-fill-mode: both; }
+[data-8b-live] #opening .op-tiles > .op-tile { --opening-turn: -8deg; animation-name: opening-tile; animation-range: cover 100vh cover 192vh; animation-timing-function: linear; transform: none; }
+[data-8b-live] #opening .op-tiles > .op-tile:nth-child(even) { --opening-turn: 9deg; }
+[data-8b-live] #opening .op-ground { animation-name: opening-spread; animation-range: cover 102vh cover 148vh; animation-timing-function: linear(0, 0.0013, 0.005, 0.0112, 0.02, 0.0313, 0.045, 0.0612, 0.08, 0.1013, 0.125, 0.1512, 0.18, 0.2112, 0.245, 0.2813, 0.32, 0.3613, 0.405, 0.4512, 0.5, 0.5487, 0.595, 0.6388, 0.68, 0.7188, 0.755, 0.7887, 0.82, 0.8488, 0.875, 0.8988, 0.92, 0.9387, 0.955, 0.9688, 0.98, 0.9888, 0.995, 0.9988, 1); --spread: var(--opening-spread); }
+[data-8b-live] #opening .op-year { animation-name: opening-year; animation-range: cover 102vh cover 148vh; animation-timing-function: linear(0, 0.0013, 0.005, 0.0112, 0.02, 0.0313, 0.045, 0.0612, 0.08, 0.1013, 0.125, 0.1512, 0.18, 0.2112, 0.245, 0.2813, 0.32, 0.3613, 0.405, 0.4512, 0.5, 0.5487, 0.595, 0.6388, 0.68, 0.7188, 0.755, 0.7887, 0.82, 0.8488, 0.875, 0.8988, 0.92, 0.9387, 0.955, 0.9688, 0.98, 0.9888, 0.995, 0.9988, 1); transform: none; }
+[data-8b-live] #opening .op-statement > .m-mark { animation-name: opening-mark-size, opening-mark-color; animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1); }
+[data-8b-live] #opening .op-statement > .m-mark:nth-of-type(1) { animation-range: cover 148vh cover 166vh; }
+[data-8b-live] #opening .op-statement > .m-mark:nth-of-type(2) { animation-range: cover 153vh cover 171vh; }
+[data-8b-live] #opening .op-statement > .m-mark:nth-of-type(3) { animation-range: cover 158vh cover 176vh; }
+@keyframes opening-tile {
+  0% { translate: 0px 0px; rotate: 0deg; scale: 1; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); }
+  54.3478% { translate: var(--opening-dx, 0px) var(--opening-dy, 0px); rotate: var(--opening-turn); scale: 0.82; }
+  67.3913% { translate: var(--opening-dx, 0px) var(--opening-dy, 0px); rotate: var(--opening-turn); scale: 0.82; }
+  100% { translate: 0px 0px; rotate: 0deg; scale: 1; }
+}
+@keyframes opening-spread { 0% { --opening-spread: 0; } 100% { --opening-spread: 1; } }
+@keyframes opening-year { 0% { translate: 0px 0px; } 100% { translate: var(--opening-year-x, 0px) var(--opening-year-y, 0px); } }
+@keyframes opening-mark-size { 0% { background-size: 0% 100%; } 100% { background-size: 100% 100%; } }
+@keyframes opening-mark-color { 0% { color: var(--color-1); } 100% { color: var(--color-2); } }
+}

@@ -1,0 +1,23 @@
+/* section:fees: from the HTML version's <style data-8b-part="section:fees"> block */
+@layer template.sections {
+#fees { padding: 128px 0 120px; }
+#fees .fe-head { row-gap: 22px; padding-bottom: 48px; }
+#fees .fe-head .m-rule { grid-column: 1 / -1; }
+#fees .fe-head h2 { grid-column: 1 / span 7; }
+#fees .fe-head p { grid-column: 9 / span 4; align-self: end; }
+#fees .fe-plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+#fees .fe-plan { display: grid; grid-template-rows: auto 1fr auto; }
+#fees .fe-stage { --room: 86px; position: relative; height: min(52svh, 420px); border-bottom: 2px solid var(--color-2); }
+#fees .fe-fill { position: absolute; left: 0; right: 0; bottom: 0; height: calc(var(--h, .6) * (100% - var(--room))); background: var(--plan-color, var(--color-5)); }
+#fees .fe-top { position: absolute; left: 0; right: 0; bottom: calc(var(--h, .6) * (100% - var(--room))); display: flex; align-items: end; justify-content: space-between; gap: 12px; padding-bottom: 12px; }
+#fees .fe-price { font-size: clamp(44px, 4.6vw, 66px); font-weight: 500; line-height: .85; letter-spacing: -0.055em; white-space: nowrap; }
+#fees .fe-price small { margin-left: 4px; font-size: 15px; letter-spacing: -0.01em; }
+#fees .fe-list { padding: 18px 0 24px; }
+#fees .fe-list li { padding: 9px 0; border-bottom: 1px solid color-mix(in srgb, var(--color-2) 30%, transparent); }
+@media (max-width: 899px) {
+  #fees { padding: 96px 0; }
+  #fees .fe-head h2, #fees .fe-head p { grid-column: 1 / -1; }
+  #fees .fe-plans { grid-template-columns: 1fr; row-gap: 48px; }
+  #fees .fe-stage { height: 220px; }
+}
+}

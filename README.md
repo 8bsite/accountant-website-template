@@ -64,7 +64,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=accou
 Yes, with a lot of editing. The structure carries over to CPA firm websites, but the calendar of UK deadlines, the pound-priced fee blocks and the lines on VAT and Making Tax Digital have to be replaced. Treat it as a CPA website template only after every date and rule has been checked against your own tax authority.
 
 **Can I use it for a firm of chartered accountants?**  
-Yes, once the wording is checked. Chartered is a regulated title, and the demo uses it twice: the team paragraph says all four accountants are chartered, and the footer line says chartered accountants for small businesses. Keep both only if they are true for your firm, and rewrite them otherwise.
+Yes, once the wording is checked. Chartered is a regulated title, and the demo uses it twice: the team paragraph says all four accountants are chartered, and the footer line says chartered accountants for small businesses. Keep both only if they are true for your firm, and rewrite them otherwise. The Next.js edition of this page turns the slab palette and fonts of DESIGN.md into tokens in tokens.css, then into [Tailwind design system colors](https://8b.com/templates/tailwind-design-system/).
 
 **How do I change the tax-year calendar?**  
 Edit the chips. Each of the twelve months holds two, with a date and a line of text, coloured by a key of three kinds: returns and accounts, VAT and quarterly updates, payroll and pensions. Replace the dates for your country and recheck them yearly. The held track takes about three screens of scroll on a desktop and four on a phone, so cutting months shortens it.
@@ -77,6 +77,15 @@ Among website templates for accountants, pick this one when your accountant webs
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, email, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/accountant-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

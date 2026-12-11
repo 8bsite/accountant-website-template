@@ -1,0 +1,20 @@
+/* scene:services-clarity: from the HTML version's <style data-8b-part="scene:services-clarity"> block */
+@property --services-dot-cell { syntax: '<length>'; inherits: true; initial-value: 6px; }
+@property --services-dot-r { syntax: '<length>'; inherits: true; initial-value: 1.2px; }
+@layer template.scenes {
+[data-8b-live] #services .sv-photo > .sv-dots { animation-name: services-dot-cell, services-dot-r; animation-timing-function: linear(0, 0.0013, 0.005, 0.0112, 0.02, 0.0313, 0.045, 0.0612, 0.08, 0.1013, 0.125, 0.1512, 0.18, 0.2112, 0.245, 0.2813, 0.32, 0.3613, 0.405, 0.4512, 0.5, 0.5487, 0.595, 0.6388, 0.68, 0.7188, 0.755, 0.7887, 0.82, 0.8488, 0.875, 0.8988, 0.92, 0.9387, 0.955, 0.9688, 0.98, 0.9888, 0.995, 0.9988, 1); animation-fill-mode: both; --dot-cell: var(--services-dot-cell); --dot-r: var(--services-dot-r); }
+[data-8b-live] #services .sv-photo > .m-photo__img { animation-name: services-photo-scale; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@media (min-width: 900px) and (min-height: 680px) {
+  [data-8b-live] #services .sv-slabs { view-timeline: --services-list block; view-timeline-inset: 0; }
+  [data-8b-live] #services .sv-photo > .sv-dots, [data-8b-live] #services .sv-photo > .m-photo__img { animation-timeline: --services-list; animation-range: cover calc(var(--services-at, 0px) + 15vh) cover calc(var(--services-at, 0px) + 105vh); }
+  [data-8b-live] #services .sv-slab:not(:last-child) { animation: services-sink linear both; animation-timeline: --services-list; animation-range: cover calc(var(--services-next, 0px) + 15vh) cover calc(var(--services-next, 0px) + 105vh); transform-origin: 50% 0%; }
+}
+@media not ((min-width: 900px) and (min-height: 680px)) {
+  [data-8b-live] #services .sv-photo { view-timeline: --services-photo block; view-timeline-inset: 0; }
+  [data-8b-live] #services .sv-photo > .sv-dots, [data-8b-live] #services .sv-photo > .m-photo__img { animation-timeline: --services-photo; animation-range: cover 5vh cover calc(50% - 5vh); }
+}
+@keyframes services-dot-cell { 0% { --services-dot-cell: 46px; } 100% { --services-dot-cell: 6px; } }
+@keyframes services-dot-r { 0% { --services-dot-r: 20px; } 100% { --services-dot-r: 1.2px; } }
+@keyframes services-photo-scale { 0% { scale: 1.2; } 100% { scale: 1; } }
+@keyframes services-sink { 0% { scale: 1; } 100% { scale: 0.9; } }
+}
