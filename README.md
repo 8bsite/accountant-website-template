@@ -10,7 +10,7 @@ Accountant website template: a one-page site for a practice that does bookkeepin
 
 <p align="center"><a href="https://8bsite.github.io/accountant-website-template/"><img src="previews/scroll.gif" alt="Accountant website template: scrolling through the first sections" width="40%"></a><br><sub>Scroll animation</sub></p>
 
-## Use it with Claude Code, Cursor or Codex
+## Use it with Claude Code, Codex, GitHub Copilot or Cursor (Grok Build)
 
 Download the four files into your project folder (`curl.exe` in Windows PowerShell):
 
@@ -24,10 +24,10 @@ curl -LO https://raw.githubusercontent.com/8bsite/accountant-website-template/ma
 Then fill in the angle brackets and give your agent this prompt:
 
 ```text
-Read AGENTS.md, then edit index.html. Turn it into the site for <my practice: name, town and office address, which of bookkeeping, tax returns and payroll I sell, my monthly plans with prices and what each includes, the day my report goes out, my country's tax year deadlines, my team and their qualifications, opening hours>. Replace prices, report figures and deadline chips first, with the data value inside every price and bar. Motion is CSS scroll-driven animation plus the inline kit: keep the gate script, section ids, data-8b attributes and the classes AGENTS.md lists; add no animation library. Never invent prices, dates, titles, licences, quotes, addresses or contacts; ask me.
+Read AGENTS.md, then edit index.html. Turn it into the site for <my practice: name, town and office address, which of bookkeeping, tax returns and payroll I sell, my monthly plans with prices and what each includes, the day my report goes out, my country's tax year deadlines, my team and their qualifications, opening hours>. Replace prices, report figures and deadline chips first, with the data value inside every price and bar. Motion is CSS scroll-driven animation plus the inline kit: leave every data-8b-part block and data-8b attribute in place; add no animation library. Never invent prices, dates, titles, licences, quotes, addresses or contacts; ask me.
 ```
 
-Accountants web design turns on facts only the owner holds, so an agent in a vibe coding session with Claude Code, Cursor or Codex works in a fixed order. First the money: the three plan prices, whose block heights come from a data value in each price, and the twelve cash bars, which read theirs too. Then the 24 tax-year chips, which follow UK dates. Set the footer wordmark's --len to the new name's character count. The motion is CSS scroll-driven animation scoped to a data-8b-live flag plus a short inline kit, so new effects go in as CSS, never as a library. The agent asks for fees, deadlines, qualifications and client permission rather than inventing them.
+Accountants web design turns on facts only the owner holds, so an agent in a vibe coding session with Claude Code, Cursor or Codex works in a fixed order. First the money: the three plan prices, whose block heights come from a data value in each price, and the twelve cash bars, which read theirs too. Then the 24 tax-year chips, which follow UK dates. Set the footer wordmark's --len to the new name's character count. The motion is CSS scroll-driven animation written in one motion style block, plus a short inline script, so new effects go in as CSS, never as a library. The agent asks for fees, deadlines, qualifications and client permission rather than inventing them.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=accountant-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -89,9 +89,9 @@ cd my-site && npm install && npm run dev
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 129 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 129 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). The scroll motion plays in Chrome and Edge 138+, Safari 26.2+ and Firefox 159+; in older browsers the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.27 from jsDelivr, 113 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.27 from jsDelivr, 113 KB; its scroll motion also plays in older browsers. Use one of the two files.
 
 ## License
 
