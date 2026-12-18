@@ -20,7 +20,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - The colour tint and the dot screen on the photos are CSS over ordinary photos, so a new photo takes the slab colours on its own; the three slab colours are --color-3, --color-4 and --color-5 in :root.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #ffffff (page background), `--color-2` #0b0b0b (text, cover, tax year, footer), `--color-3` #fe7141 (orange slab, highlights, buttons), `--color-4` #cdabfe (lavender report section, slab), `--color-5` #d1ddd3 (sage questions section, slab), `--color-6` #595959 (secondary text), `--color-7` #a8a8a8 (muted text on black); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, phone, email, form): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
